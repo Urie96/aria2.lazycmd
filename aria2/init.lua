@@ -1,5 +1,13 @@
 local M = {}
 
+function M.meta()
+  return {
+    icon = '󰇚',
+    desc = 'aria2 download manager',
+    color = 'blue',
+  }
+end
+
 local api = require 'aria2.api'
 local config = require 'aria2.config'
 local metas = require 'aria2.metas'
