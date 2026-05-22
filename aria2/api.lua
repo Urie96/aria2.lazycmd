@@ -269,8 +269,8 @@ end
 function M.add_uri(uri, cb)
   local uris = {}
   for line in uri:gmatch '[^\r\n]+' do
-    line = line:match '^%s*(.-)%s*$'
-    if line ~= '' then table.insert(uris, line) end
+    local trimmed = line:match '^%s*(.-)%s*$'
+    if trimmed ~= '' then table.insert(uris, trimmed) end
   end
 
   local count = #uris
